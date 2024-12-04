@@ -29,7 +29,7 @@ The smart contract is implemented in Solidity and is deployed to the Sepolia tes
 - **getCampaignContributions**: Returns all the contributions made to a specific campaign, enabling transparency.
 
 To ensure the security and integrity when transferring USDC tokens, we used the OpenZeppelin ERC20 library to interact with the USDC smart contract.
-You can find the smart contract code at this github repository: 
+You can find the smart contract code at this github repository: [https://github.com/CCBC2024/ccmp-606-smart-contract](https://github.com/CCBC2024/ccmp-606-smart-contract)
 
 #### Frontend
 The frontend is a simple web application built using React.js. The frontend has the following features:
